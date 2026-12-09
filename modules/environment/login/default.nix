@@ -87,7 +87,7 @@ in
       prootStatic =
         let
           crossCompiledPaths = {
-            aarch64-linux = "/nix/store/dvf2ck9bkw7yyrlkjk87xz1anaxsgrd6-proot-termux-static-aarch64-unknown-linux-android-unstable-2026-02-20";
+            aarch64-linux = "/nix/store/sj0hwfzn8b6h6zi5np4v3gsnipfb323m-proot-termux-static-aarch64-unknown-linux-android-5.1.107.104";
             x86_64-linux = "/nix/store/w7fksni07fhss7hzkyf4knn5171prj88-proot-termux-static-x86_64-unknown-linux-android-unstable-2026-02-20";
           };
         in

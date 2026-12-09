@@ -9,13 +9,13 @@
 
 stdenv.mkDerivation {
   pname = "proot-termux";
-  version = "unstable-2026-02-20";
+  version = "5.1.107.104";
 
   src = fetchFromGitHub {
     repo = "proot";
     owner = "termux";
-    rev = "ab2e3464d04483b98a0614b470f3f8950d5a6468";
-    hash = "sha256-TMYkLmk+NnYcqJKF6RSOkN4S8AI5+HaNcgZZe/5E0vI=";
+    rev = "v5.1.107.104";
+    hash = "sha256-lJFKbh5yTBZuXEkvb/dwWI1YtWnvUjNmvE4QEZ2DLfE=";
   };
 
   # ashmem.h is rather small, our needs are even smaller, so just define these:
